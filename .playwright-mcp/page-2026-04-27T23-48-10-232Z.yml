@@ -1,0 +1,588 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - link "Monte Z početna" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Monte Z" [ref=e7]
+        - navigation [ref=e8]:
+          - link "Početna" [ref=e9] [cursor=pointer]:
+            - /url: /
+            - text: Početna
+          - link "Kolekcija" [ref=e11] [cursor=pointer]:
+            - /url: "#kolekcija"
+            - text: Kolekcija
+          - link "Muškarci" [ref=e12] [cursor=pointer]:
+            - /url: "#muskarci"
+            - text: Muškarci
+          - link "Žene" [ref=e13] [cursor=pointer]:
+            - /url: "#zene"
+            - text: Žene
+          - link "Novo" [ref=e14] [cursor=pointer]:
+            - /url: "#novo"
+            - text: Novo
+          - link "O nama" [ref=e15] [cursor=pointer]:
+            - /url: "#o-nama"
+            - text: O nama
+        - generic [ref=e16]:
+          - button "Profil" [ref=e17]:
+            - img [ref=e18]
+          - button "Omiljeni proizvodi" [ref=e21]:
+            - img [ref=e22]
+          - button "Korpa" [ref=e24]:
+            - img [ref=e25]
+            - generic [ref=e28]: "2"
+      - generic [ref=e29]:
+        - generic:
+          - img "Futuristički prikaz Monte Z majice, duksa, parfema, sata i torbice"
+        - generic [ref=e30]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - generic [ref=e34]:
+                - img [ref=e35]
+                - text: PREMIUM STREETWEAR
+              - heading "NOVA ERA URBANOG STILA" [level=1] [ref=e38]:
+                - generic [ref=e39]: NOVA ERA
+                - generic [ref=e40]: URBANOG STILA
+              - paragraph [ref=e41]: Moderna odeća i aksesoari kreirani za one koji postavljaju trendove, ne prate ih.
+              - generic [ref=e42]:
+                - link "Kupi odmah" [ref=e44] [cursor=pointer]:
+                  - /url: "#kolekcija"
+                  - text: Kupi odmah
+                  - img [ref=e45]
+                - link "Pogledaj kolekciju" [ref=e48] [cursor=pointer]:
+                  - /url: "#kolekcija"
+                  - text: Pogledaj kolekciju
+                  - img [ref=e49]
+            - generic [ref=e52]:
+              - generic [ref=e53]:
+                - img [ref=e55]
+                - generic [ref=e58]:
+                  - generic [ref=e59]: Premium kvalitet
+                  - generic [ref=e60]: Pažljivo birani materijali
+              - generic [ref=e61]:
+                - img [ref=e63]
+                - generic [ref=e68]:
+                  - generic [ref=e69]: Brza dostava
+                  - generic [ref=e70]: 1-2 radna dana
+              - generic [ref=e71]:
+                - img [ref=e73]
+                - generic [ref=e78]:
+                  - generic [ref=e79]: Lako vraćanje
+                  - generic [ref=e80]: 30 dana za povrat
+          - generic [ref=e81]:
+            - region "Kategorije" [ref=e82]:
+              - generic [ref=e83]:
+                - link "Majice" [ref=e84] [cursor=pointer]:
+                  - /url: "#majice"
+                  - img [ref=e86]
+                  - generic [ref=e88]: Majice
+                - link "Trenerke" [ref=e89] [cursor=pointer]:
+                  - /url: "#trenerke"
+                  - img [ref=e91]
+                  - generic [ref=e94]: Trenerke
+                - link "Duksevi" [ref=e95] [cursor=pointer]:
+                  - /url: "#duksevi"
+                  - img [ref=e97]
+                  - generic [ref=e99]: Duksevi
+                - link "Kompleti" [ref=e100] [cursor=pointer]:
+                  - /url: "#kompleti"
+                  - img [ref=e102]
+                  - generic [ref=e106]: Kompleti
+                - link "Torbice" [ref=e107] [cursor=pointer]:
+                  - /url: "#torbice"
+                  - img [ref=e109]
+                  - generic [ref=e113]: Torbice
+                - link "Satovi" [ref=e114] [cursor=pointer]:
+                  - /url: "#satovi"
+                  - img [ref=e116]
+                  - generic [ref=e121]: Satovi
+                - link "Parfemi" [ref=e122] [cursor=pointer]:
+                  - /url: "#parfemi"
+                  - img [ref=e124]
+                  - generic [ref=e129]: Parfemi
+            - region "Promocije" [ref=e130]:
+              - link "Nova kolekcija Spring / Summer 2026 Istraži" [ref=e131] [cursor=pointer]:
+                - /url: "#nova-kolekcija"
+                - generic [ref=e137]: Nova kolekcija
+                - generic [ref=e138]: Spring / Summer 2026
+                - generic [ref=e139]:
+                  - text: Istraži
+                  - img [ref=e140]
+              - link "Bestsellers Najprodavaniji komadi Pogledaj" [ref=e142] [cursor=pointer]:
+                - /url: "#bestsellers"
+                - generic [ref=e148]: Bestsellers
+                - generic [ref=e149]: Najprodavaniji komadi
+                - generic [ref=e150]:
+                  - text: Pogledaj
+                  - img [ref=e151]
+              - 'link "Premium drop Limited Edition Drop #7 Saznaj više" [ref=e153] [cursor=pointer]':
+                - /url: "#premium-drop"
+                - generic [ref=e159]: Premium drop
+                - generic [ref=e160]: "Limited Edition Drop #7"
+                - generic [ref=e161]:
+                  - text: Saznaj više
+                  - img [ref=e162]
+      - generic [ref=e164]:
+        - generic [ref=e165]:
+          - generic [ref=e166]:
+            - heading "IZDVOJENI PROIZVODI" [level=2] [ref=e167]
+            - paragraph [ref=e168]: Pažljivo odabrani komadi koji definišu vaš stil.
+          - link "Pogledaj sve proizvode" [ref=e170] [cursor=pointer]:
+            - /url: "#bestsellers"
+            - generic [ref=e171]: Pogledaj sve proizvode
+            - img [ref=e172]
+        - generic [ref=e174]:
+          - article [ref=e175]:
+            - generic [ref=e176]:
+              - generic [ref=e177]: NOVO
+              - button "Sačuvaj Hoodie Black" [ref=e178]:
+                - img [ref=e179]
+              - generic "hoodie placeholder" [ref=e181]:
+                - img [ref=e193]
+                - generic [ref=e197]:
+                  - paragraph [ref=e198]: hoodie
+                  - paragraph [ref=e199]: Hoodie silhouette
+            - generic [ref=e201]:
+              - paragraph [ref=e202]: MONTEZ
+              - heading "Hoodie Black" [level=3] [ref=e203]
+              - generic [ref=e204]:
+                - paragraph [ref=e205]: 9.990 RSD
+                - button "Dodaj Hoodie Black u korpu" [ref=e206]:
+                  - img [ref=e207]
+          - article [ref=e210]:
+            - generic [ref=e211]:
+              - generic [ref=e212]: NOVO
+              - button "Sačuvaj Majica Urban V2" [ref=e213]:
+                - img [ref=e214]
+              - generic "t-shirt placeholder" [ref=e216]:
+                - img [ref=e228]
+                - generic [ref=e232]:
+                  - paragraph [ref=e233]: t-shirt
+                  - paragraph [ref=e234]: Urban tee
+            - generic [ref=e236]:
+              - paragraph [ref=e237]: MONTEZ
+              - heading "Majica Urban V2" [level=3] [ref=e238]
+              - generic [ref=e239]:
+                - paragraph [ref=e240]: 4.490 RSD
+                - button "Dodaj Majica Urban V2 u korpu" [ref=e241]:
+                  - img [ref=e242]
+          - article [ref=e245]:
+            - generic [ref=e246]:
+              - generic [ref=e247]: NOVO
+              - button "Sačuvaj Trenerka Set Pro" [ref=e248]:
+                - img [ref=e249]
+              - generic "tracksuit placeholder" [ref=e251]:
+                - img [ref=e263]
+                - generic [ref=e267]:
+                  - paragraph [ref=e268]: tracksuit
+                  - paragraph [ref=e269]: Tracksuit set
+            - generic [ref=e271]:
+              - paragraph [ref=e272]: MONTEZ
+              - heading "Trenerka Set Pro" [level=3] [ref=e273]
+              - generic [ref=e274]:
+                - paragraph [ref=e275]: 13.990 RSD
+                - button "Dodaj Trenerka Set Pro u korpu" [ref=e276]:
+                  - img [ref=e277]
+          - article [ref=e280]:
+            - generic [ref=e281]:
+              - generic [ref=e282]: NOVO
+              - button "Sačuvaj Noir Elite Parfum" [ref=e283]:
+                - img [ref=e284]
+              - generic "perfume placeholder" [ref=e286]:
+                - img [ref=e298]
+                - generic [ref=e302]:
+                  - paragraph [ref=e303]: perfume
+                  - paragraph [ref=e304]: Noir bottle
+            - generic [ref=e306]:
+              - paragraph [ref=e307]: MONTEZ
+              - heading "Noir Elite Parfum" [level=3] [ref=e308]
+              - generic [ref=e309]:
+                - paragraph [ref=e310]: 8.490 RSD
+                - button "Dodaj Noir Elite Parfum u korpu" [ref=e311]:
+                  - img [ref=e312]
+          - article [ref=e315]:
+            - generic [ref=e316]:
+              - generic [ref=e317]: NOVO
+              - button "Sačuvaj VX-01 Black Edition" [ref=e318]:
+                - img [ref=e319]
+              - generic "watch placeholder" [ref=e321]:
+                - img [ref=e333]
+                - generic [ref=e337]:
+                  - paragraph [ref=e338]: watch
+                  - paragraph [ref=e339]: Black edition
+            - generic [ref=e341]:
+              - paragraph [ref=e342]: MONTEZ
+              - heading "VX-01 Black Edition" [level=3] [ref=e343]
+              - generic [ref=e344]:
+                - paragraph [ref=e345]: 15.990 RSD
+                - button "Dodaj VX-01 Black Edition u korpu" [ref=e346]:
+                  - img [ref=e347]
+          - article [ref=e350]:
+            - generic [ref=e351]:
+              - generic [ref=e352]: NOVO
+              - button "Sačuvaj Urban Crossbody" [ref=e353]:
+                - img [ref=e354]
+              - generic "bag placeholder" [ref=e356]:
+                - img [ref=e368]
+                - generic [ref=e372]:
+                  - paragraph [ref=e373]: bag
+                  - paragraph [ref=e374]: Crossbody bag
+            - generic [ref=e376]:
+              - paragraph [ref=e377]: MONTEZ
+              - heading "Urban Crossbody" [level=3] [ref=e378]
+              - generic [ref=e379]:
+                - paragraph [ref=e380]: 6.490 RSD
+                - button "Dodaj Urban Crossbody u korpu" [ref=e381]:
+                  - img [ref=e382]
+      - generic [ref=e386]:
+        - article [ref=e387]:
+          - generic [ref=e391]:
+            - generic [ref=e392]:
+              - paragraph [ref=e393]: Nova kolekcija
+              - heading "SPRING / SUMMER 2026" [level=3] [ref=e395]
+              - paragraph [ref=e396]: Novo poglavlje. Isti stav.
+              - link "Istraži kolekciju" [ref=e397] [cursor=pointer]:
+                - /url: "#bestsellers"
+                - generic [ref=e398]: Istraži kolekciju
+                - img [ref=e399]
+            - generic "Nova kolekcija placeholder" [ref=e401]:
+              - img [ref=e413]
+              - generic [ref=e417]:
+                - paragraph [ref=e418]: Nova kolekcija
+                - paragraph [ref=e419]: Campaign visual
+        - article [ref=e421]:
+          - generic [ref=e425]:
+            - generic [ref=e426]:
+              - paragraph [ref=e427]: Limited drop
+              - 'heading "LIMITED EDITION DROP #7" [level=3] [ref=e429]'
+              - paragraph [ref=e430]: Samo 200 primeraka. Ne propustite.
+              - link "Saznaj više" [ref=e431] [cursor=pointer]:
+                - /url: "#bestsellers"
+                - generic [ref=e432]: Saznaj više
+                - img [ref=e433]
+            - generic "Limited drop placeholder" [ref=e435]:
+              - img [ref=e447]
+              - generic [ref=e451]:
+                - paragraph [ref=e452]: Limited drop
+                - paragraph [ref=e453]: Campaign visual
+      - generic [ref=e455]:
+        - generic [ref=e456]:
+          - generic [ref=e457]:
+            - heading "BESTSELLERI" [level=2] [ref=e458]
+            - paragraph [ref=e459]: Najtraženiji komadi. Provereno. Stil koji ne izlazi iz mode.
+          - generic [ref=e461]:
+            - button "Bestselleri" [ref=e462]
+            - button "Novo" [ref=e463]
+            - button "Streetwear" [ref=e464]
+            - button "Aksesoari" [ref=e465]
+        - generic [ref=e466]:
+          - article [ref=e467]:
+            - generic [ref=e468]:
+              - generic [ref=e469]: BESTSELLER
+              - button "Sačuvaj Hoodie Elite" [ref=e470]:
+                - img [ref=e471]
+              - generic "hoodie placeholder" [ref=e473]:
+                - img [ref=e485]
+                - generic [ref=e489]:
+                  - paragraph [ref=e490]: hoodie
+                  - paragraph [ref=e491]: Hoodie silhouette
+            - generic [ref=e493]:
+              - paragraph [ref=e494]: MONTEZ
+              - heading "Hoodie Elite" [level=3] [ref=e495]
+              - generic [ref=e496]:
+                - paragraph [ref=e497]: 9.990 RSD
+                - button "Dodaj Hoodie Elite u korpu" [ref=e498]:
+                  - img [ref=e499]
+          - article [ref=e502]:
+            - generic [ref=e503]:
+              - generic [ref=e504]: BESTSELLER
+              - button "Sačuvaj Majica Urban V2" [ref=e505]:
+                - img [ref=e506]
+              - generic "t-shirt placeholder" [ref=e508]:
+                - img [ref=e520]
+                - generic [ref=e524]:
+                  - paragraph [ref=e525]: t-shirt
+                  - paragraph [ref=e526]: Urban tee
+            - generic [ref=e528]:
+              - paragraph [ref=e529]: MONTEZ
+              - heading "Majica Urban V2" [level=3] [ref=e530]
+              - generic [ref=e531]:
+                - paragraph [ref=e532]: 4.490 RSD
+                - button "Dodaj Majica Urban V2 u korpu" [ref=e533]:
+                  - img [ref=e534]
+          - article [ref=e537]:
+            - generic [ref=e538]:
+              - generic [ref=e539]: BESTSELLER
+              - button "Sačuvaj Cargo Pulse Pro" [ref=e540]:
+                - img [ref=e541]
+              - generic "pants placeholder" [ref=e543]:
+                - img [ref=e555]
+                - generic [ref=e559]:
+                  - paragraph [ref=e560]: pants
+                  - paragraph [ref=e561]: Cargo detail
+            - generic [ref=e563]:
+              - paragraph [ref=e564]: MONTEZ
+              - heading "Cargo Pulse Pro" [level=3] [ref=e565]
+              - generic [ref=e566]:
+                - paragraph [ref=e567]: 6.490 RSD
+                - button "Dodaj Cargo Pulse Pro u korpu" [ref=e568]:
+                  - img [ref=e569]
+          - article [ref=e572]:
+            - generic [ref=e573]:
+              - generic [ref=e574]: BESTSELLER
+              - button "Sačuvaj Noir Elite Parfum" [ref=e575]:
+                - img [ref=e576]
+              - generic "perfume placeholder" [ref=e578]:
+                - img [ref=e590]
+                - generic [ref=e594]:
+                  - paragraph [ref=e595]: perfume
+                  - paragraph [ref=e596]: Noir bottle
+            - generic [ref=e598]:
+              - paragraph [ref=e599]: MONTEZ
+              - heading "Noir Elite Parfum" [level=3] [ref=e600]
+              - generic [ref=e601]:
+                - paragraph [ref=e602]: 8.490 RSD
+                - button "Dodaj Noir Elite Parfum u korpu" [ref=e603]:
+                  - img [ref=e604]
+          - article [ref=e607]:
+            - generic [ref=e608]:
+              - generic [ref=e609]: BESTSELLER
+              - button "Sačuvaj VX-67 Black Edition" [ref=e610]:
+                - img [ref=e611]
+              - generic "watch placeholder" [ref=e613]:
+                - img [ref=e625]
+                - generic [ref=e629]:
+                  - paragraph [ref=e630]: watch
+                  - paragraph [ref=e631]: Black edition
+            - generic [ref=e633]:
+              - paragraph [ref=e634]: MONTEZ
+              - heading "VX-67 Black Edition" [level=3] [ref=e635]
+              - generic [ref=e636]:
+                - paragraph [ref=e637]: 15.990 RSD
+                - button "Dodaj VX-67 Black Edition u korpu" [ref=e638]:
+                  - img [ref=e639]
+          - article [ref=e642]:
+            - generic [ref=e643]:
+              - generic [ref=e644]: BESTSELLER
+              - button "Sačuvaj Urban Crossbody" [ref=e645]:
+                - img [ref=e646]
+              - generic "bag placeholder" [ref=e648]:
+                - img [ref=e660]
+                - generic [ref=e664]:
+                  - paragraph [ref=e665]: bag
+                  - paragraph [ref=e666]: Crossbody bag
+            - generic [ref=e668]:
+              - paragraph [ref=e669]: MONTEZ
+              - heading "Urban Crossbody" [level=3] [ref=e670]
+              - generic [ref=e671]:
+                - paragraph [ref=e672]: 6.490 RSD
+                - button "Dodaj Urban Crossbody u korpu" [ref=e673]:
+                  - img [ref=e674]
+      - generic [ref=e681]:
+        - generic [ref=e682]:
+          - heading "NAŠA PRIČA. NAŠ KVALITET." [level=2] [ref=e683]
+          - paragraph [ref=e684]: MONTEZ nije samo brend. To je stav, disciplina i posvećenost detaljima. Svaki komad nastaje uz preciznost, kvalitetne materijale i bez kompromisa. Jer kvalitet se ne vidi na prvi pogled, već se oseća pri svakom nošenju.
+          - generic [ref=e685]:
+            - generic [ref=e687]:
+              - img [ref=e688]
+              - generic [ref=e691]:
+                - paragraph [ref=e692]: Premium materijali
+                - paragraph [ref=e693]: Pažljivo birani
+            - generic [ref=e695]:
+              - img [ref=e696]
+              - generic [ref=e698]:
+                - paragraph [ref=e699]: Bez kompromisa
+                - paragraph [ref=e700]: 12+ tačaka kontrole
+            - generic [ref=e702]:
+              - img [ref=e703]
+              - generic [ref=e706]:
+                - paragraph [ref=e707]: Limitirane kolekcije
+                - paragraph [ref=e708]: Ekskluzivni dropovi
+        - generic "MONTEZ atelier placeholder" [ref=e709]:
+          - img [ref=e721]
+          - generic [ref=e725]:
+            - paragraph [ref=e726]: MONTEZ atelier
+            - paragraph [ref=e727]: Material detail
+      - generic [ref=e729]:
+        - generic [ref=e730]:
+          - heading "ŠTA KAŽU NAŠI KUPCI" [level=2] [ref=e732]
+          - generic [ref=e734]:
+            - generic [ref=e735]:
+              - button "Prethodna recenzija" [ref=e736]:
+                - img [ref=e737]
+              - button "Sledeća recenzija" [ref=e739]:
+                - img [ref=e740]
+            - link "Pogledaj sve recenzije" [ref=e742] [cursor=pointer]:
+              - /url: "#reviews"
+              - generic [ref=e743]: Pogledaj sve recenzije
+              - img [ref=e744]
+        - generic [ref=e746]:
+          - article [ref=e747]:
+            - generic [ref=e749]:
+              - img [ref=e750]
+              - img [ref=e752]
+              - img [ref=e754]
+              - img [ref=e756]
+              - img [ref=e758]
+            - paragraph [ref=e760]: "\"Kvalitet je na vrhunskom nivou. Materijal, kroj, pakovanje - sve savršeno. Definitivno moj omiljeni brend.\""
+            - generic [ref=e761]:
+              - generic [ref=e762]: "1"
+              - paragraph [ref=e763]: Marko P.
+              - generic [ref=e764]:
+                - img [ref=e765]
+                - text: Verifikovani kupac
+          - article [ref=e768]:
+            - generic [ref=e770]:
+              - img [ref=e771]
+              - img [ref=e773]
+              - img [ref=e775]
+              - img [ref=e777]
+              - img [ref=e779]
+            - paragraph [ref=e781]: "\"Nisam očekivao ovakav premium feel. Parfem Noir Elite je nestvaran! Vraćam se po još.\""
+            - generic [ref=e782]:
+              - generic [ref=e783]: "2"
+              - paragraph [ref=e784]: Luka S.
+              - generic [ref=e785]:
+                - img [ref=e786]
+                - text: Verifikovani kupac
+          - article [ref=e789]:
+            - generic [ref=e791]:
+              - img [ref=e792]
+              - img [ref=e794]
+              - img [ref=e796]
+              - img [ref=e798]
+              - img [ref=e800]
+            - paragraph [ref=e802]: "\"Torba Urban Pro je brutalna! Udobnost na max, a izgleda moćno. Samo tako nastavite!\""
+            - generic [ref=e803]:
+              - generic [ref=e804]: "3"
+              - paragraph [ref=e805]: Stefan M.
+              - generic [ref=e806]:
+                - img [ref=e807]
+                - text: Verifikovani kupac
+      - generic [ref=e813]:
+        - generic "drop alert placeholder" [ref=e814]:
+          - img [ref=e825]
+          - generic [ref=e830]:
+            - paragraph [ref=e831]: drop alert
+            - paragraph [ref=e832]: Exclusive drops
+        - generic [ref=e834]:
+          - paragraph [ref=e835]: BUDI UVEK KORAK ISPRED
+          - heading "EXCLUSIVE DROPS & DEALS" [level=2] [ref=e836]
+          - paragraph [ref=e837]: Prijavi se na naš newsletter i prvi saznaj za nove kolekcije, ekskluzivne dropove i posebne ponude.
+        - generic [ref=e838]:
+          - generic [ref=e839]:
+            - generic [ref=e840]:
+              - generic [ref=e841]: E-mail adresa
+              - textbox "E-mail adresa" [ref=e842]:
+                - /placeholder: Unesi svoju e-mail adresu
+            - button "Prijavi me" [ref=e843]:
+              - generic [ref=e844]: Prijavi me
+              - img [ref=e845]
+          - paragraph [ref=e847]: Bez spama. Obaveštavamo samo važno.
+      - generic [ref=e851]:
+        - generic [ref=e852]:
+          - img "Montez" [ref=e854]
+          - paragraph [ref=e855]: Premium streetwear za one koji žive autentično. Kvalitet. Stil. Stav.
+          - paragraph [ref=e856]: © 2026 Montez. Sva prava zadržana.
+        - generic [ref=e857]:
+          - generic [ref=e858]:
+            - heading "SHOP" [level=3] [ref=e859]
+            - list [ref=e860]:
+              - listitem [ref=e861]:
+                - link "Svi proizvodi" [ref=e862] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e863]:
+                - link "Novo" [ref=e864] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e865]:
+                - link "Bestselleri" [ref=e866] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e867]:
+                - link "Streetwear" [ref=e868] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e869]:
+                - link "Aksesoari" [ref=e870] [cursor=pointer]:
+                  - /url: "#featured-products"
+          - generic [ref=e871]:
+            - heading "PODRŠKA" [level=3] [ref=e872]
+            - list [ref=e873]:
+              - listitem [ref=e874]:
+                - link "Pomoć & FAQ" [ref=e875] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e876]:
+                - link "Dostava i povraćaj" [ref=e877] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e878]:
+                - link "Vodič za veličine" [ref=e879] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e880]:
+                - link "Praćenje porudžbine" [ref=e881] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e882]:
+                - link "Kontakt" [ref=e883] [cursor=pointer]:
+                  - /url: "#featured-products"
+          - generic [ref=e884]:
+            - heading "KOMPANIJA" [level=3] [ref=e885]
+            - list [ref=e886]:
+              - listitem [ref=e887]:
+                - link "O nama" [ref=e888] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e889]:
+                - link "Naša priča" [ref=e890] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e891]:
+                - link "Materijali & kvalitet" [ref=e892] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e893]:
+                - link "Karijera" [ref=e894] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e895]:
+                - link "Saradnja" [ref=e896] [cursor=pointer]:
+                  - /url: "#featured-products"
+        - generic [ref=e897]:
+          - heading "PRATI NAS" [level=3] [ref=e898]
+          - list [ref=e899]:
+            - listitem [ref=e900]:
+              - link "Instagram" [ref=e901] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e902]
+                - text: Instagram
+            - listitem [ref=e905]:
+              - link "TikTok" [ref=e906] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e907]
+                - text: TikTok
+            - listitem [ref=e910]:
+              - link "YouTube" [ref=e911] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e912]
+                - text: YouTube
+            - listitem [ref=e914]:
+              - link "Facebook" [ref=e915] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e916]
+                - text: Facebook
+      - generic [ref=e919]:
+        - generic [ref=e920]:
+          - img [ref=e922]
+          - generic [ref=e925]:
+            - heading "Sigurna kupovina" [level=3] [ref=e926]
+            - paragraph [ref=e927]: SSL enkripcija
+        - generic [ref=e928]:
+          - img [ref=e930]
+          - generic [ref=e935]:
+            - heading "Brza dostava" [level=3] [ref=e936]
+            - paragraph [ref=e937]: 1-2 radna dana
+        - generic [ref=e938]:
+          - img [ref=e940]
+          - generic [ref=e943]:
+            - heading "Lako vraćanje" [level=3] [ref=e944]
+            - paragraph [ref=e945]: 30 dana za povrat
+        - generic [ref=e946]:
+          - img [ref=e948]
+          - generic [ref=e950]:
+            - heading "Sigurna plaćanja" [level=3] [ref=e951]
+            - paragraph [ref=e952]: Kartice & keš pri dostavi
+  - button "Open Next.js Dev Tools" [ref=e958] [cursor=pointer]:
+    - img [ref=e959]

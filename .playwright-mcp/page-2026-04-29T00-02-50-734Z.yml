@@ -1,0 +1,544 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - link "Monte Z početna" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Monte Z" [ref=e7]
+        - navigation [ref=e8]:
+          - link "Početna" [ref=e9] [cursor=pointer]:
+            - /url: /
+            - text: Početna
+          - link "Kolekcija" [ref=e11] [cursor=pointer]:
+            - /url: "#kolekcija"
+            - text: Kolekcija
+          - link "Muškarci" [ref=e12] [cursor=pointer]:
+            - /url: "#muskarci"
+            - text: Muškarci
+          - link "Žene" [ref=e13] [cursor=pointer]:
+            - /url: "#zene"
+            - text: Žene
+          - link "Novo" [ref=e14] [cursor=pointer]:
+            - /url: "#novo"
+            - text: Novo
+          - link "O nama" [ref=e15] [cursor=pointer]:
+            - /url: "#o-nama"
+            - text: O nama
+        - generic [ref=e16]:
+          - button "Profil" [ref=e17]:
+            - img [ref=e18]
+          - button "Omiljeni proizvodi" [ref=e21]:
+            - img [ref=e22]
+          - button "Korpa" [ref=e24]:
+            - img [ref=e25]
+            - generic [ref=e28]: "2"
+      - generic [ref=e29]:
+        - generic:
+          - img "Futuristički prikaz Monte Z majice, duksa, parfema, sata i torbice"
+        - generic [ref=e30]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - generic [ref=e34]:
+                - img [ref=e35]
+                - text: PREMIUM STREETWEAR
+              - heading "NOVA ERA URBANOG STILA" [level=1] [ref=e39]:
+                - generic [ref=e40]: NOVA ERA
+                - generic [ref=e41]: URBANOG STILA
+              - paragraph [ref=e43]: Moderna odeća i aksesoari kreirani za one koji postavljaju trendove, ne prate ih.
+              - generic [ref=e44]:
+                - link "Kupi odmah" [ref=e46] [cursor=pointer]:
+                  - /url: "#kolekcija"
+                  - text: Kupi odmah
+                  - img [ref=e47]
+                - link "Pogledaj kolekciju" [ref=e50] [cursor=pointer]:
+                  - /url: "#kolekcija"
+                  - text: Pogledaj kolekciju
+                  - img [ref=e51]
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - img [ref=e57]
+                - generic [ref=e60]:
+                  - generic [ref=e61]: Premium kvalitet
+                  - generic [ref=e62]: Pažljivo birani materijali
+              - generic [ref=e63]:
+                - img [ref=e65]
+                - generic [ref=e70]:
+                  - generic [ref=e71]: Brza dostava
+                  - generic [ref=e72]: 1-2 radna dana
+              - generic [ref=e73]:
+                - img [ref=e75]
+                - generic [ref=e80]:
+                  - generic [ref=e81]: Lako vraćanje
+                  - generic [ref=e82]: 30 dana za povrat
+          - generic [ref=e83]:
+            - region "Kategorije" [ref=e84]:
+              - generic [ref=e85]:
+                - link "Montez majice ikonica Majice" [ref=e86] [cursor=pointer]:
+                  - /url: "#majice"
+                  - img "Montez majice ikonica" [ref=e88]
+                  - generic [ref=e89]: Majice
+                - link "Montez trenerke ikonica Trenerke" [ref=e90] [cursor=pointer]:
+                  - /url: "#trenerke"
+                  - img "Montez trenerke ikonica" [ref=e92]
+                  - generic [ref=e93]: Trenerke
+                - link "Montez duksevi ikonica Duksevi" [ref=e94] [cursor=pointer]:
+                  - /url: "#duksevi"
+                  - img "Montez duksevi ikonica" [ref=e96]
+                  - generic [ref=e97]: Duksevi
+                - link "Montez kompleti ikonica Kompleti" [ref=e98] [cursor=pointer]:
+                  - /url: "#kompleti"
+                  - img "Montez kompleti ikonica" [ref=e100]
+                  - generic [ref=e101]: Kompleti
+                - link "Montez torbice ikonica Torbice" [ref=e102] [cursor=pointer]:
+                  - /url: "#torbice"
+                  - img "Montez torbice ikonica" [ref=e104]
+                  - generic [ref=e105]: Torbice
+                - link "Montez satovi ikonica Satovi" [ref=e106] [cursor=pointer]:
+                  - /url: "#satovi"
+                  - img "Montez satovi ikonica" [ref=e108]
+                  - generic [ref=e109]: Satovi
+                - link "Montez parfemi ikonica Parfemi" [ref=e110] [cursor=pointer]:
+                  - /url: "#parfemi"
+                  - img "Montez parfemi ikonica" [ref=e112]
+                  - generic [ref=e113]: Parfemi
+            - region "Promocije" [ref=e114]:
+              - link "Nova kolekcija Spring / Summer 2026 Istraži" [ref=e115] [cursor=pointer]:
+                - /url: "#nova-kolekcija"
+                - generic [ref=e122]: Nova kolekcija
+                - generic [ref=e123]: Spring / Summer 2026
+                - generic [ref=e124]:
+                  - text: Istraži
+                  - img [ref=e125]
+              - link "Bestsellers Najprodavaniji komadi Pogledaj" [ref=e127] [cursor=pointer]:
+                - /url: "#bestsellers"
+                - generic [ref=e134]: Bestsellers
+                - generic [ref=e135]: Najprodavaniji komadi
+                - generic [ref=e136]:
+                  - text: Pogledaj
+                  - img [ref=e137]
+              - 'link "Premium drop Limited Edition Drop #7 Saznaj više" [ref=e139] [cursor=pointer]':
+                - /url: "#premium-drop"
+                - generic [ref=e146]: Premium drop
+                - generic [ref=e147]: "Limited Edition Drop #7"
+                - generic [ref=e148]:
+                  - text: Saznaj više
+                  - img [ref=e149]
+      - generic [ref=e151]:
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - heading "IZDVOJENI PROIZVODI" [level=2] [ref=e154]
+            - paragraph [ref=e155]: Pažljivo odabrani komadi koji definišu vaš stil.
+          - link "Pogledaj sve proizvode" [ref=e157] [cursor=pointer]:
+            - /url: "#bestsellers"
+            - generic [ref=e158]: Pogledaj sve proizvode
+            - img [ref=e159]
+        - generic [ref=e161]:
+          - article [ref=e162]:
+            - generic [ref=e163]:
+              - generic [ref=e164]: NOVO
+              - button "Sačuvaj Tech Fleece Triple Black Duks" [ref=e165]:
+                - img [ref=e166]
+              - generic "hoodie placeholder" [ref=e168]:
+                - img "hoodie product visual" [ref=e179]
+            - generic [ref=e180]:
+              - paragraph [ref=e181]: MONTEZ
+              - heading "Tech Fleece Triple Black Duks" [level=3] [ref=e182]
+              - generic [ref=e183]:
+                - paragraph [ref=e184]: 9.990 RSD
+                - button "Dodaj Tech Fleece Triple Black Duks u korpu" [ref=e185]:
+                  - img [ref=e186]
+          - article [ref=e189]:
+            - generic [ref=e190]:
+              - generic [ref=e191]: NOVO
+              - button "Sačuvaj Ralph Lauren Cream Majica" [ref=e192]:
+                - img [ref=e193]
+              - generic "t-shirt placeholder" [ref=e195]:
+                - img "t-shirt product visual" [ref=e206]
+            - generic [ref=e207]:
+              - paragraph [ref=e208]: MONTEZ
+              - heading "Ralph Lauren Cream Majica" [level=3] [ref=e209]
+              - generic [ref=e210]:
+                - paragraph [ref=e211]: 4.490 RSD
+                - button "Dodaj Ralph Lauren Cream Majica u korpu" [ref=e212]:
+                  - img [ref=e213]
+          - article [ref=e216]:
+            - generic [ref=e217]:
+              - generic [ref=e218]: NOVO
+              - button "Sačuvaj Adidas Firebird Classic Trenerka" [ref=e219]:
+                - img [ref=e220]
+              - generic "tracksuit placeholder" [ref=e222]:
+                - img "tracksuit product visual" [ref=e233]
+            - generic [ref=e234]:
+              - paragraph [ref=e235]: MONTEZ
+              - heading "Adidas Firebird Classic Trenerka" [level=3] [ref=e236]
+              - generic [ref=e237]:
+                - paragraph [ref=e238]: 13.990 RSD
+                - button "Dodaj Adidas Firebird Classic Trenerka u korpu" [ref=e239]:
+                  - img [ref=e240]
+          - article [ref=e243]:
+            - generic [ref=e244]:
+              - generic [ref=e245]: NOVO
+              - button "Sačuvaj Carolina Herrera Bad Boy Parfem" [ref=e246]:
+                - img [ref=e247]
+              - generic "perfume placeholder" [ref=e249]:
+                - img "perfume product visual" [ref=e260]
+            - generic [ref=e261]:
+              - paragraph [ref=e262]: MONTEZ
+              - heading "Carolina Herrera Bad Boy Parfem" [level=3] [ref=e263]
+              - generic [ref=e264]:
+                - paragraph [ref=e265]: 8.490 RSD
+                - button "Dodaj Carolina Herrera Bad Boy Parfem u korpu" [ref=e266]:
+                  - img [ref=e267]
+          - article [ref=e270]:
+            - generic [ref=e271]:
+              - generic [ref=e272]: NOVO
+              - button "Sačuvaj G-Shock Triple Black Sat" [ref=e273]:
+                - img [ref=e274]
+              - generic "watch placeholder" [ref=e276]:
+                - img "watch product visual" [ref=e287]
+            - generic [ref=e288]:
+              - paragraph [ref=e289]: MONTEZ
+              - heading "G-Shock Triple Black Sat" [level=3] [ref=e290]
+              - generic [ref=e291]:
+                - paragraph [ref=e292]: 15.990 RSD
+                - button "Dodaj G-Shock Triple Black Sat u korpu" [ref=e293]:
+                  - img [ref=e294]
+          - article [ref=e297]:
+            - generic [ref=e298]:
+              - generic [ref=e299]: NOVO
+              - button "Sačuvaj Lacoste Torbica" [ref=e300]:
+                - img [ref=e301]
+              - generic "bag placeholder" [ref=e303]:
+                - img "bag product visual" [ref=e314]
+            - generic [ref=e315]:
+              - paragraph [ref=e316]: MONTEZ
+              - heading "Lacoste Torbica" [level=3] [ref=e317]
+              - generic [ref=e318]:
+                - paragraph [ref=e319]: 6.490 RSD
+                - button "Dodaj Lacoste Torbica u korpu" [ref=e320]:
+                  - img [ref=e321]
+      - generic [ref=e325]:
+        - article [ref=e326]:
+          - generic [ref=e330]:
+            - generic [ref=e331]:
+              - paragraph [ref=e332]: Nova kolekcija
+              - heading "SPRING / SUMMER 2026" [level=3] [ref=e334]
+              - paragraph [ref=e335]: Novo poglavlje. Isti stav.
+              - link "Istraži kolekciju" [ref=e336] [cursor=pointer]:
+                - /url: "#bestsellers"
+                - generic [ref=e337]: Istraži kolekciju
+                - img [ref=e338]
+            - img "SPRING / SUMMER 2026" [ref=e341]
+        - article [ref=e344]:
+          - generic [ref=e348]:
+            - generic [ref=e349]:
+              - paragraph [ref=e350]: Limited drop
+              - 'heading "LIMITED EDITION DROP #7" [level=3] [ref=e352]'
+              - paragraph [ref=e353]: Samo 200 primeraka. Ne propustite.
+              - link "Saznaj više" [ref=e354] [cursor=pointer]:
+                - /url: "#bestsellers"
+                - generic [ref=e355]: Saznaj više
+                - img [ref=e356]
+            - 'img "LIMITED EDITION DROP #7" [ref=e359]'
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - heading "BESTSELLERI" [level=2] [ref=e365]
+            - paragraph [ref=e366]: Najtraženiji komadi. Provereno. Stil koji ne izlazi iz mode.
+          - generic [ref=e368]:
+            - button "Bestselleri" [ref=e369]
+            - button "Novo" [ref=e370]
+            - button "Streetwear" [ref=e371]
+            - button "Aksesoari" [ref=e372]
+        - generic [ref=e373]:
+          - article [ref=e374]:
+            - generic [ref=e375]:
+              - generic [ref=e376]: BESTSELLER
+              - button "Sačuvaj Tech Fleece Triple Black Duks" [ref=e377]:
+                - img [ref=e378]
+              - generic "hoodie placeholder" [ref=e380]:
+                - img "hoodie product visual" [ref=e391]
+            - generic [ref=e392]:
+              - paragraph [ref=e393]: MONTEZ
+              - heading "Tech Fleece Triple Black Duks" [level=3] [ref=e394]
+              - generic [ref=e395]:
+                - paragraph [ref=e396]: 9.990 RSD
+                - button "Dodaj Tech Fleece Triple Black Duks u korpu" [ref=e397]:
+                  - img [ref=e398]
+          - article [ref=e401]:
+            - generic [ref=e402]:
+              - generic [ref=e403]: BESTSELLER
+              - button "Sačuvaj Ralph Lauren Cream Majica" [ref=e404]:
+                - img [ref=e405]
+              - generic "t-shirt placeholder" [ref=e407]:
+                - img "t-shirt product visual" [ref=e418]
+            - generic [ref=e419]:
+              - paragraph [ref=e420]: MONTEZ
+              - heading "Ralph Lauren Cream Majica" [level=3] [ref=e421]
+              - generic [ref=e422]:
+                - paragraph [ref=e423]: 4.490 RSD
+                - button "Dodaj Ralph Lauren Cream Majica u korpu" [ref=e424]:
+                  - img [ref=e425]
+          - article [ref=e428]:
+            - generic [ref=e429]:
+              - generic [ref=e430]: BESTSELLER
+              - button "Sačuvaj Adidas Firebird Classic Trenerka" [ref=e431]:
+                - img [ref=e432]
+              - generic "pants placeholder" [ref=e434]:
+                - img "pants product visual" [ref=e445]
+            - generic [ref=e446]:
+              - paragraph [ref=e447]: MONTEZ
+              - heading "Adidas Firebird Classic Trenerka" [level=3] [ref=e448]
+              - generic [ref=e449]:
+                - paragraph [ref=e450]: 6.490 RSD
+                - button "Dodaj Adidas Firebird Classic Trenerka u korpu" [ref=e451]:
+                  - img [ref=e452]
+          - article [ref=e455]:
+            - generic [ref=e456]:
+              - generic [ref=e457]: BESTSELLER
+              - button "Sačuvaj Carolina Herrera Bad Boy Parfem" [ref=e458]:
+                - img [ref=e459]
+              - generic "perfume placeholder" [ref=e461]:
+                - img "perfume product visual" [ref=e472]
+            - generic [ref=e473]:
+              - paragraph [ref=e474]: MONTEZ
+              - heading "Carolina Herrera Bad Boy Parfem" [level=3] [ref=e475]
+              - generic [ref=e476]:
+                - paragraph [ref=e477]: 8.490 RSD
+                - button "Dodaj Carolina Herrera Bad Boy Parfem u korpu" [ref=e478]:
+                  - img [ref=e479]
+          - article [ref=e482]:
+            - generic [ref=e483]:
+              - generic [ref=e484]: BESTSELLER
+              - button "Sačuvaj G-Shock Triple Black Sat" [ref=e485]:
+                - img [ref=e486]
+              - generic "watch placeholder" [ref=e488]:
+                - img "watch product visual" [ref=e499]
+            - generic [ref=e500]:
+              - paragraph [ref=e501]: MONTEZ
+              - heading "G-Shock Triple Black Sat" [level=3] [ref=e502]
+              - generic [ref=e503]:
+                - paragraph [ref=e504]: 15.990 RSD
+                - button "Dodaj G-Shock Triple Black Sat u korpu" [ref=e505]:
+                  - img [ref=e506]
+          - article [ref=e509]:
+            - generic [ref=e510]:
+              - generic [ref=e511]: BESTSELLER
+              - button "Sačuvaj Lacoste Torbica" [ref=e512]:
+                - img [ref=e513]
+              - generic "bag placeholder" [ref=e515]:
+                - img "bag product visual" [ref=e526]
+            - generic [ref=e527]:
+              - paragraph [ref=e528]: MONTEZ
+              - heading "Lacoste Torbica" [level=3] [ref=e529]
+              - generic [ref=e530]:
+                - paragraph [ref=e531]: 6.490 RSD
+                - button "Dodaj Lacoste Torbica u korpu" [ref=e532]:
+                  - img [ref=e533]
+      - generic [ref=e540]:
+        - generic [ref=e541]:
+          - heading "NAŠA PRIČA. NAŠ KVALITET." [level=2] [ref=e542]
+          - paragraph [ref=e543]: MONTEZ nije samo brend. To je stav, disciplina i posvećenost detaljima. Svaki komad nastaje uz preciznost, kvalitetne materijale i bez kompromisa. Jer kvalitet se ne vidi na prvi pogled, već se oseća pri svakom nošenju.
+          - generic [ref=e544]:
+            - generic [ref=e546]:
+              - img [ref=e547]
+              - generic [ref=e550]:
+                - paragraph [ref=e551]: Premium materijali
+                - paragraph [ref=e552]: Pažljivo birani
+            - generic [ref=e554]:
+              - img [ref=e555]
+              - generic [ref=e557]:
+                - paragraph [ref=e558]: Bez kompromisa
+                - paragraph [ref=e559]: 12+ tačaka kontrole
+            - generic [ref=e561]:
+              - img [ref=e562]
+              - generic [ref=e565]:
+                - paragraph [ref=e566]: Limitirane kolekcije
+                - paragraph [ref=e567]: Ekskluzivni dropovi
+        - generic [ref=e568]:
+          - img "Montez kvalitet materijala" [ref=e569]
+          - generic [ref=e574]:
+            - paragraph [ref=e575]: MONTEZ atelier
+            - paragraph [ref=e576]: Material detail
+      - generic [ref=e577]:
+        - generic [ref=e578]:
+          - heading "ŠTA KAŽU NAŠI KUPCI" [level=2] [ref=e580]
+          - generic [ref=e582]:
+            - generic [ref=e583]:
+              - button "Prethodna recenzija" [ref=e584]:
+                - img [ref=e585]
+              - button "Sledeća recenzija" [ref=e587]:
+                - img [ref=e588]
+            - link "Pogledaj sve recenzije" [ref=e590] [cursor=pointer]:
+              - /url: "#reviews"
+              - generic [ref=e591]: Pogledaj sve recenzije
+              - img [ref=e592]
+        - generic [ref=e594]:
+          - article [ref=e595]:
+            - generic [ref=e597]:
+              - img [ref=e598]
+              - img [ref=e600]
+              - img [ref=e602]
+              - img [ref=e604]
+              - img [ref=e606]
+            - paragraph [ref=e608]: "\"Kvalitet je na vrhunskom nivou. Materijal, kroj, pakovanje - sve savršeno. Definitivno moj omiljeni brend.\""
+            - generic [ref=e609]:
+              - generic [ref=e610]: "1"
+              - paragraph [ref=e611]: Marko P.
+              - generic [ref=e612]:
+                - img [ref=e613]
+                - text: Verifikovani kupac
+          - article [ref=e616]:
+            - generic [ref=e618]:
+              - img [ref=e619]
+              - img [ref=e621]
+              - img [ref=e623]
+              - img [ref=e625]
+              - img [ref=e627]
+            - paragraph [ref=e629]: "\"Nisam očekivao ovakav premium feel. Parfem Noir Elite je nestvaran! Vraćam se po još.\""
+            - generic [ref=e630]:
+              - generic [ref=e631]: "2"
+              - paragraph [ref=e632]: Luka S.
+              - generic [ref=e633]:
+                - img [ref=e634]
+                - text: Verifikovani kupac
+          - article [ref=e637]:
+            - generic [ref=e639]:
+              - img [ref=e640]
+              - img [ref=e642]
+              - img [ref=e644]
+              - img [ref=e646]
+              - img [ref=e648]
+            - paragraph [ref=e650]: "\"Torba Urban Pro je brutalna! Udobnost na max, a izgleda moćno. Samo tako nastavite!\""
+            - generic [ref=e651]:
+              - generic [ref=e652]: "3"
+              - paragraph [ref=e653]: Stefan M.
+              - generic [ref=e654]:
+                - img [ref=e655]
+                - text: Verifikovani kupac
+      - generic [ref=e661]:
+        - generic "drop alert placeholder" [ref=e662]:
+          - img "drop alert product visual" [ref=e673]
+          - generic [ref=e676]:
+            - paragraph [ref=e677]: drop alert
+            - paragraph [ref=e678]: Exclusive drops
+        - generic [ref=e680]:
+          - paragraph [ref=e681]: BUDI UVEK KORAK ISPRED
+          - heading "EXCLUSIVE DROPS & DEALS" [level=2] [ref=e682]
+          - paragraph [ref=e683]: Prijavi se na naš newsletter i prvi saznaj za nove kolekcije, ekskluzivne dropove i posebne ponude.
+        - generic [ref=e684]:
+          - generic [ref=e685]:
+            - generic [ref=e686]:
+              - generic [ref=e687]: E-mail adresa
+              - textbox "E-mail adresa" [ref=e688]:
+                - /placeholder: Unesi svoju e-mail adresu
+            - button "Prijavi me" [ref=e689]:
+              - generic [ref=e690]: Prijavi me
+              - img [ref=e691]
+          - paragraph [ref=e693]: Bez spama. Obaveštavamo samo važno.
+      - generic [ref=e697]:
+        - generic [ref=e698]:
+          - img "Montez" [ref=e700]
+          - paragraph [ref=e701]: Premium streetwear za one koji žive autentično. Kvalitet. Stil. Stav.
+          - paragraph [ref=e702]: © 2026 Montez. Sva prava zadržana.
+        - generic [ref=e703]:
+          - generic [ref=e704]:
+            - heading "SHOP" [level=3] [ref=e705]
+            - list [ref=e706]:
+              - listitem [ref=e707]:
+                - link "Svi proizvodi" [ref=e708] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e709]:
+                - link "Novo" [ref=e710] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e711]:
+                - link "Bestselleri" [ref=e712] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e713]:
+                - link "Streetwear" [ref=e714] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e715]:
+                - link "Aksesoari" [ref=e716] [cursor=pointer]:
+                  - /url: "#featured-products"
+          - generic [ref=e717]:
+            - heading "PODRŠKA" [level=3] [ref=e718]
+            - list [ref=e719]:
+              - listitem [ref=e720]:
+                - link "Pomoć & FAQ" [ref=e721] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e722]:
+                - link "Dostava i povraćaj" [ref=e723] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e724]:
+                - link "Vodič za veličine" [ref=e725] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e726]:
+                - link "Praćenje porudžbine" [ref=e727] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e728]:
+                - link "Kontakt" [ref=e729] [cursor=pointer]:
+                  - /url: "#featured-products"
+          - generic [ref=e730]:
+            - heading "KOMPANIJA" [level=3] [ref=e731]
+            - list [ref=e732]:
+              - listitem [ref=e733]:
+                - link "O nama" [ref=e734] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e735]:
+                - link "Naša priča" [ref=e736] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e737]:
+                - link "Materijali & kvalitet" [ref=e738] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e739]:
+                - link "Karijera" [ref=e740] [cursor=pointer]:
+                  - /url: "#featured-products"
+              - listitem [ref=e741]:
+                - link "Saradnja" [ref=e742] [cursor=pointer]:
+                  - /url: "#featured-products"
+        - generic [ref=e743]:
+          - heading "PRATI NAS" [level=3] [ref=e744]
+          - list [ref=e745]:
+            - listitem [ref=e746]:
+              - link "Instagram" [ref=e747] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e748]
+                - text: Instagram
+            - listitem [ref=e751]:
+              - link "TikTok" [ref=e752] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e753]
+                - text: TikTok
+            - listitem [ref=e756]:
+              - link "YouTube" [ref=e757] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e758]
+                - text: YouTube
+            - listitem [ref=e760]:
+              - link "Facebook" [ref=e761] [cursor=pointer]:
+                - /url: "#featured-products"
+                - img [ref=e762]
+                - text: Facebook
+      - generic [ref=e765]:
+        - generic [ref=e766]:
+          - img [ref=e768]
+          - generic [ref=e771]:
+            - heading "Sigurna kupovina" [level=3] [ref=e772]
+            - paragraph [ref=e773]: SSL enkripcija
+        - generic [ref=e774]:
+          - img [ref=e776]
+          - generic [ref=e781]:
+            - heading "Brza dostava" [level=3] [ref=e782]
+            - paragraph [ref=e783]: 1-2 radna dana
+        - generic [ref=e784]:
+          - img [ref=e786]
+          - generic [ref=e789]:
+            - heading "Lako vraćanje" [level=3] [ref=e790]
+            - paragraph [ref=e791]: 30 dana za povrat
+        - generic [ref=e792]:
+          - img [ref=e794]
+          - generic [ref=e796]:
+            - heading "Sigurna plaćanja" [level=3] [ref=e797]
+            - paragraph [ref=e798]: Kartice & keš pri dostavi
+  - button "Open Next.js Dev Tools" [ref=e804] [cursor=pointer]:
+    - img [ref=e805]
